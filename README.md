@@ -2,19 +2,19 @@
 
 # Refurral
 
-Refurral is a browser extension that shows who you know at a company while you're looking at its jobs on LinkedIn.
+Most interviews result from a referral instead of a cold apply. Refurral is a free browser extension that shows who you know at a company while you're looking at its jobs on LinkedIn.
 
 Hover over a company's name to see your connections there, its open roles and what employees say about it. You can bookmark the people you want to ask for a referral and keep track of who you've messaged.
 
-**[Download Refurral](https://github.com/loloHey123/refurral/releases/latest/download/refurral.zip)** · free, for Chrome and Brave on a computer
+**[Download Refurral](https://github.com/loloHey123/refurral/releases/latest/download/refurral.zip)** 
 
 ![A jobs page where companies are highlighted. Hovering one opens a card with connections, roles and company details, then a saved list with a drafted message.](images/demo.gif)
 
-[Watch the full video](refurral-demo.mp4). I made up the people, the companies and the jobs page in it. The extension is real.
+[Watch the full video](refurral-demo.mp4). 
 
 ## Why I made this
 
-Finding a referral usually means leaving the job post, searching the company, and scrolling through your connections to see who works there. Then you do it again for the next company. I wanted all of that in one place.
+Finding a referral usually means clicking through multiple screens to search the company, scroll through your connections to see who works there, and look for open roles. I wanted all of that in one place.
 
 ## What it does
 
@@ -27,10 +27,8 @@ Finding a referral usually means leaving the job post, searching the company, an
 - Highlights the companies on a page that are hiring for your job titles. If you know someone there, the highlight is solid. If you don't, it's a dotted underline.
 - Shows your connections at a company, with recruiters and people in your field first.
 - Lists the company's open roles that match your job titles and locations.
-- Saves the people you want to ask, with a status and a note for each. You can archive people and bring them back later.
-- If you add a Claude API key, it also looks up funding, pay and employee reviews, and drafts your message. It never sends anything, so you'll copy the message into LinkedIn yourself.
-
-A small pixel cat appears during setup and when you update someone's status.
+- Saves and organizes the people you want to ask for a referral.
+- If you add a Claude API key, it also looks up funding, pay and employee reviews, and drafts your referral request message.
 
 ## Install
 
@@ -72,9 +70,7 @@ Import a new file every month or so to pick up people you've connected with sinc
 
 You only need a key for funding, reviews, pay and message drafts.
 
-It's separate from a Claude subscription. You can [create one here](https://platform.claude.com/settings/keys), and Anthropic charges you for what you use. Refurral looks up funding when you open a company's details. Reviews and drafts only run when you click for them. It stops spending at $5 a month, which you can change in Settings.
-
-Claude writes these answers from web searches and can get things wrong, so check the linked sources.
+It's separate from a Claude subscription. You can [create one here](https://platform.claude.com/settings/keys), and Anthropic charges you for what you use. Refurral looks up funding when you open a company's details. Reviews and drafts only run when you click for them. You can also set a max monthly limit for spend.
 
 ## Before you install
 
