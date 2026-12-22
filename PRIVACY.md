@@ -1,6 +1,6 @@
 # Privacy
 
-Refurral has no server, no account and no tracking. I can't see who uses it or what they do.
+Refurral doesn't have a server, accounts or tracking, so I can't see who uses it or what they do.
 
 ## What stays in your browser
 
@@ -23,4 +23,4 @@ Removing the extension deletes all of it. **Clear all data** in Settings does to
 
 Anthropic handles what it receives under [its own privacy policy](https://www.anthropic.com/legal/privacy).
 
-Your connections file is never sent anywhere. Your notes are never sent anywhere.
+Your connections file and your notes are never sent anywhere.
